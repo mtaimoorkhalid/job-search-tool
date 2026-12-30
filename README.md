@@ -34,13 +34,12 @@ I open one page, and the new jobs are there, sorted by how well they fit me.
 ## How it is built
 
 ```mermaid
-flowchart LR
-  A["Job ads"] --> B["Read the ad:<br/>role, level,<br/>skills, language"]
-  B --> C["Put copies<br/>together"]
-  C --> D["Score against<br/>my profile"]
-  D --> E["Dashboard"]
-  E --> F["CV and letter<br/>draft"]
-  F --> G["I check<br/>and send"]
+flowchart TB
+  A["Job ads"] --> B["Read the ad: role, level, skills, language"]
+  B --> C["Put copies together"]
+  C --> D["Score against my profile"]
+  D --> E["CV and letter draft"]
+  E --> F["I check and send"]
 ```
 
 | Part | What I used |
