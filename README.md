@@ -59,4 +59,4 @@ The code is private, because it is made for my own job search and has my own dat
 
 Taimoor Khalid · taimoormkh@gmail.com · [LinkedIn](https://linkedin.com/in/mtaimoorkhalid)
 
-© 2026 Muhammad Taimoor Khalid. All rights reserved. If you want to use the text or pictures, please ask me first. See [LICENSE](LICENSE).
+© 2026 Muhammad Taimoor Khalid. If you'd like to use the text or pictures, please send me a message first. The details are in the [LICENSE](LICENSE) file.
